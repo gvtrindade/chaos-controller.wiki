@@ -1,7 +1,7 @@
-## Objective: 
+## Objective
 - Build a firmware platform for custom 2.4ghz controllers, consisting of a controller and a receiver
 
-## Requirements:
+## Requirements
 ### Controller
 - Primarily wireless, using 2.4ghz protocol
 - Wired functionality
