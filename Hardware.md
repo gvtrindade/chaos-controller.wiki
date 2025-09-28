@@ -1,5 +1,3 @@
-# Hardware
-
 ## SoC considerations
 - atmega32u4 for the controller (though it could prove to be hard if gyroscope functionality were to ever be implemented)
 - rp2040 (could be overkill, though the gp2040 is a similar product that works)
