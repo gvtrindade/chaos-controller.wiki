@@ -29,3 +29,9 @@
 - Vibration Motors
 - Gyro
 - PS4 touch
+
+### To check
+- Waratah - HID generator
+- BQ24072 - Charging chip
+- JST PH battery connector
+- Learn about buck boost converter - 3.3v to 5v
